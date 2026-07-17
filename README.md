@@ -21,6 +21,8 @@ The project calculates RFM metrics, assigns customer scores, segments customers 
 - NumPy
 - Power BI
 - Excel
+- Git
+- GitHub
 
 ---
 
@@ -60,7 +62,7 @@ customer-rfm-analysis/
 3. Assign RFM scores.
 4. Calculate the combined RFM score.
 5. Segment customers into business groups.
-6. Export the results to CSV.
+6. Export the segmented customers to CSV.
 7. Build an interactive Power BI dashboard.
 
 ---
@@ -115,11 +117,13 @@ The dashboard includes:
 
 ## Results
 
-Both the SQL and Python implementations produce identical RFM scores and customer segments. The generated dataset is used to build the Power BI dashboard for business analysis.
+Both SQL and Python implementations produce identical RFM scores and customer segmentation results, ensuring consistency across different analytical tools.
+
+The generated dataset is used as the source for the Power BI dashboard.
 
 ## Business Insights
 
 - Champions generate the highest revenue.
-- At Risk customers have the lowest purchase frequency and spending.
 - Loyal Customers contribute a significant share of total revenue.
+- At Risk customers have the lowest purchase frequency and spending.
 - Customer segmentation helps identify retention and marketing opportunities.

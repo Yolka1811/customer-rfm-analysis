@@ -1,0 +1,12 @@
+# Normalize text files
+* text=auto
+
+# Detect notebook as Python
+*.ipynb linguist-language=Python
+
+# Ignore generated data when calculating repository language
+*.csv linguist-generated=true
+*.xlsx linguist-generated=true
+
+# Power BI files
+*.pbix binary

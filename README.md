@@ -160,8 +160,8 @@ The analysis revealed several actionable business insights:
 
 Potential enhancements for this project include:
 
-- Dynamic RFM segmentation parameters
-- Time-based trend analysis
-- Customer Lifetime Value (CLV) estimation
+- Dynamic RFM segmentation based on quantiles
 - Cohort analysis
-- Automated data refresh
+- Customer retention analysis
+- Customer Lifetime Value (CLV) estimation
+- Automated Power BI data refresh

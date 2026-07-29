@@ -1,14 +1,37 @@
 # Customer RFM Analysis
 
-Customer segmentation project using **RFM (Recency, Frequency, Monetary) Analysis** implemented with **PostgreSQL**, **Python (Pandas)** and **Power BI**.
+## Project Overview
 
-The project calculates RFM metrics, assigns customer scores, segments customers based on purchasing behavior, and visualizes the results in an interactive dashboard.
+This project demonstrates a complete end-to-end customer segmentation workflow using the RFM (Recency, Frequency, Monetary) methodology.
+
+The RFM analysis was first implemented in PostgreSQL. The same business logic was then reproduced and validated in Python (Pandas) to ensure consistent results across different analytical tools. The validated dataset was finally visualized in Power BI through an interactive dashboard.
 
 ---
 
 ## Dashboard
 
 ![RFM Dashboard](images/dashboard.png)
+
+📄 **Interactive dashboard (PDF):** [dashboard.pdf](reports/dashboard.pdf)
+
+---
+
+## Business Problem
+
+An e-commerce company wants to better understand customer purchasing behavior to improve customer retention, optimize marketing campaigns, and increase customer lifetime value.
+
+This project applies the RFM (Recency, Frequency, Monetary) framework to segment customers into business groups and support data-driven marketing decisions.
+
+---
+
+## Key Skills Demonstrated
+
+- Customer segmentation using the RFM methodology
+- SQL analytical queries with CTEs and Window Functions
+- Data validation using Python (Pandas)
+- Business-oriented customer segmentation
+- Interactive dashboard development in Power BI
+- Data visualization and business reporting
 
 ---
 
@@ -28,7 +51,7 @@ The project calculates RFM metrics, assigns customer scores, segments customers 
 
 ## Project Structure
 
-```
+```text
 customer-rfm-analysis/
 │
 ├── data/
@@ -47,6 +70,9 @@ customer-rfm-analysis/
 ├── images/
 │   └── dashboard.png
 │
+├── reports/
+│   └── dashboard.pdf
+│
 └── README.md
 ```
 
@@ -54,16 +80,11 @@ customer-rfm-analysis/
 
 ## Workflow
 
-1. Load the customer orders dataset.
-2. Calculate RFM metrics:
-   - Recency
-   - Frequency
-   - Monetary
-3. Assign RFM scores.
-4. Calculate the combined RFM score.
-5. Segment customers into business groups.
-6. Export the segmented customers to CSV.
-7. Build an interactive Power BI dashboard.
+1. Load and prepare transactional data
+2. Perform the RFM analysis in PostgreSQL
+3. Reproduce and validate the SQL results in Python (Pandas)
+4. Export the validated RFM dataset
+5. Build an interactive Power BI dashboard
 
 ---
 
@@ -71,7 +92,7 @@ customer-rfm-analysis/
 
 | Segment | Description |
 |---------|-------------|
-| Champion | Recent, frequent and high-value customers |
+| Champion | Recent, frequent, and high-value customers |
 | Loyal Customer | Customers who purchase regularly and generate strong revenue |
 | Regular Customer | Customers with average purchasing activity |
 | At Risk | Customers who have not purchased recently and require attention |
@@ -86,16 +107,18 @@ customer-rfm-analysis/
 - CASE expressions
 - RFM score calculation
 - Customer segmentation
+- Business-friendly segment ordering
 
 ---
 
 ## Python Highlights
 
-- Data loading with Pandas
-- Data aggregation using `groupby()`
-- RFM score calculation
-- Customer segmentation using `numpy.select()`
-- Exporting results to CSV
+- Load transactional data with Pandas
+- Reproduce the SQL RFM logic
+- Validate the SQL implementation
+- Calculate RFM scores
+- Create customer segments using `numpy.select()`
+- Export the validated dataset for Power BI
 
 ---
 
@@ -107,23 +130,38 @@ The dashboard includes:
 - Total Customers
 - Total Orders
 - Average Revenue per Customer
-- Revenue by Product Category
 - Revenue by Customer Segment
+- Customers by Customer Segment
 - Orders by Customer Segment
-- Customers by Segment
-- Payment Method Filter
+- Revenue Share by Customer Segment
 
 ---
 
 ## Results
 
-Both SQL and Python implementations produce identical RFM scores and customer segmentation results, ensuring consistency across different analytical tools.
+The SQL and Python implementations produced identical RFM scores and customer segments, confirming the consistency of the analytical workflow.
 
-The generated dataset is used as the source for the Power BI dashboard.
+The validated RFM dataset was then used to build an interactive Power BI dashboard for business reporting and visualization.
+
+---
 
 ## Business Insights
 
-- Champions generate the highest revenue.
-- Loyal Customers contribute a significant share of total revenue.
-- At Risk customers have the lowest purchase frequency and spending.
-- Customer segmentation helps identify retention and marketing opportunities.
+The analysis revealed several actionable business insights:
+
+- Champion customers generate the largest share of total revenue and should remain the primary focus of loyalty programs.
+- Loyal Customers contribute a significant share of revenue and represent strong long-term business value.
+- Regular Customers have the potential to become Loyal Customers through targeted marketing campaigns.
+- At Risk customers contribute the smallest share of revenue and represent an opportunity for re-engagement and retention campaigns.
+
+---
+
+## Future Improvements
+
+Potential enhancements for this project include:
+
+- Dynamic RFM segmentation parameters
+- Time-based trend analysis
+- Customer Lifetime Value (CLV) estimation
+- Cohort analysis
+- Automated data refresh

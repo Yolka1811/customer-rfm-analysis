@@ -4,7 +4,7 @@
 
 This project demonstrates a complete end-to-end customer segmentation workflow using the RFM (Recency, Frequency, Monetary) methodology.
 
-The RFM analysis was first implemented in PostgreSQL. The same business logic was then reproduced and validated in Python (Pandas) to ensure consistent results across different analytical tools. The validated dataset was finally visualized in Power BI through an interactive dashboard.
+The RFM analysis was first implemented in PostgreSQL. I rebuilt the same RFM logic in Python to check that it matched the SQL results — it did. Doing it twice in two tools was my way of making sure the segmentation was actually correct, not just plausible-looking. The validated dataset was finally visualized in Power BI through an interactive dashboard.
 
 ---
 
@@ -20,7 +20,7 @@ The RFM analysis was first implemented in PostgreSQL. The same business logic wa
 
 An e-commerce company wants to better understand customer purchasing behavior to improve customer retention, optimize marketing campaigns, and increase customer lifetime value.
 
-This project applies the RFM (Recency, Frequency, Monetary) framework to segment customers into business groups and support data-driven marketing decisions.
+This project applies the RFM (Recency, Frequency, Monetary) framework to segment customers into business groups.
 
 ---
 
@@ -150,7 +150,7 @@ The validated RFM dataset was then used to build an interactive Power BI dashboa
 The analysis revealed several actionable business insights:
 
 - Champion customers generate the largest share of total revenue and should remain the primary focus of loyalty programs.
-- Loyal Customers contribute a significant share of revenue and represent strong long-term business value.
+- Loyal Customers buy regularly and are the segment most likely to become Champions with the right nudges.
 - Regular Customers have the potential to become Loyal Customers through targeted marketing campaigns.
 - At Risk customers contribute the smallest share of revenue and represent an opportunity for re-engagement and retention campaigns.
 
@@ -160,8 +160,5 @@ The analysis revealed several actionable business insights:
 
 Potential enhancements for this project include:
 
-- Dynamic RFM segmentation based on quantiles
 - Cohort analysis
 - Customer retention analysis
-- Customer Lifetime Value (CLV) estimation
-- Automated Power BI data refresh
